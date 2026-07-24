@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/index.html</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/deviceDetail.jsp</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/SyncGroupsServlet.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/devices.jsp</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/SyncScalefusionServlet.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/conexion/LoginServlet.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/conexion/BDconexion.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/ImportarInventarioServlet.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/DeviceListServlet.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/ExportFirmwareCSVServlet.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/dashboard.css</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/consultaFirmware.jsp</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/config/AppConfig.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/deviceDetail.css</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/seguridad/PasswordUtil.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/dashboard.jsp</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/ImportarCanales.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/Tassta.jsp</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/tasstaDetail.jsp</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/web/tassta.css</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/seguridad/AuthUtil.java</file>
+            <file>file:/C:/Users/LuisAngelFloresPaz/Documents/NetBeansProjects/AppImplementacion/src/java/SyncAppsServlet.java</file>
+        </group>
+    </open-files>
+</project-private>
